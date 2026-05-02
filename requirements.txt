@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+langchain
+langgraph
+langchain-google-genai
+langchain-community
+pydantic
+python-dotenv
+faiss-cpu
+pypdf
+streamlit
+requests
+beautifulsoup4

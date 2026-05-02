@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-agent-ai-system"
+version = "0.1.0"
+description = "Multi-agent AI system with FastAPI backend"
+authors = [{name = "Your Name"}]
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "langchain",
+    "langgraph",
+    "langchain-google-genai",
+    "langchain-community",
+    "pydantic",
+    "python-dotenv",
+    "faiss-cpu",
+    "pypdf",
+    "streamlit",
+    "requests",
+    "beautifulsoup4"
+]
+]
