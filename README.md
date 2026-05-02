@@ -30,7 +30,7 @@ pip install -r requirements.txt
 Create a `.env` file and replace the placeholder with your real key:
 ```
 GOOGLE_API_KEY=YOUR_REAL_GOOGLE_API_KEY
-MODEL_NAME=gemini-1.5-flash
+MODEL_NAME=gemini-2.5-flash
 TEMPERATURE=0.7
 ```
 
